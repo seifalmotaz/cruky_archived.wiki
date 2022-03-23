@@ -11,7 +11,7 @@ import "./otherfile.dart";
 
 void main() async {
     Cruky cruky = Cruky();
-    cruky.lib(#otherfile);
+    cruky.lib(#otherfile); // library name
     await cruky.bind();
     cruky.serve();
 }
