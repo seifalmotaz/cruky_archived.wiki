@@ -1,6 +1,6 @@
 if you are working in a big application that has many files and many routes you can use this wat to include the files.
 
-## Example
+## Example in libraries way
 - create file `main.dart` with:
 
 ```dart
