@@ -28,3 +28,6 @@ for json content type request and contains
 - files: for the reuest body return `Map<String, FilePart>`
 - parameters: for the path parameters return `Map`
 - query: for the request path query
+
+## Notes
+- All of the request types are extending `SimpleRequest` class
