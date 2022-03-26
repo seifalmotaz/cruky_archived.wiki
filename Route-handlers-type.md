@@ -25,7 +25,7 @@ Direct handler is the simple way to handle requests and maybe a little bit faste
 
 ```dart
 @Route.get('/')
-Future<List> todoUpdate(JsonRequest req) async {
+Future<List> todoUpdate(JsonReq req) async {
     // your code here...
     return [];
 }
