@@ -3,7 +3,7 @@
 
 There are two types of method handler `InDirect` and `Direct` handler. we will know here what is the difference between them.
 
-## InDirect handler
+## InDirect handler `This type will discontinue for a while for updates`
 
 InDirect handler is the easiest way to handle route requests, this handler makes a lot of work for you. Let's take an example:
 
