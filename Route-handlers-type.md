@@ -32,3 +32,6 @@ Future<List> todoUpdate(JsonRequest req) async {
 ```
 
 Here you can get the id and the task with `req['id']` or you can specify the field location with `req.body['id']`.
+
+## Notes
+- We recommend you to use the `Direct` methods for more performance and the `InDirect` method is still in dev mode

@@ -1,19 +1,19 @@
 We have support for the most popular requests content type:
 
-## SimpleRequest
+## SimpleReq
 for reuest the does not has a content type
 - path: for the request path `Uri`
 - parameters: for the path parameters return `Map`
 - query: for the request path query
 
-## FormRequest
+## FormReq
 for form content type request and contains 
 - path: for the request path `Uri`
 - form: for the request form body return `Map`
 - parameters: for the path parameters return  `Map`
 - query: for the request path query 
 
-## iFormRequest
+## iFormReq
 for multipart form content type request and contains
 - path: for the request path `Uri`
 - form: for the request form body return `Map`
@@ -21,7 +21,7 @@ for multipart form content type request and contains
 - parameters: for the path parameters return `Map`
 - query: for the request path query
 
-## JsonRequest
+## JsonReq
 for json content type request and contains
 - path: for the request path `Uri`
 - body: for the request json body return `Map`
@@ -30,4 +30,5 @@ for json content type request and contains
 - query: for the request path query
 
 ## Notes
-- All of the request types are extending `SimpleRequest` class
+- `Req` is abbreviation for Request
+- All of the request types are extending `SimpleReq` class
