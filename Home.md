@@ -1,2 +1,1 @@
-## This is a doc for cruky package
-You can see table of the content in the right.
+There are a lot of good changes happening so the docs will be updated as soon as possible.
